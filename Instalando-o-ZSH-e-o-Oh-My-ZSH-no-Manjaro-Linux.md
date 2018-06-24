@@ -6,7 +6,10 @@
 
 - \# pacman -S zsh
 
-### 1.2: Configurando o ZSH com padrão (no lugar do Bash):
+#### 1.1.1: Ativando o autosuggestions:
+- \$ pacman -S zsh-autosuggestions
+
+### 1.2: Configurando o ZSH como padrão (no lugar do Bash):
 
 No terminal, digite:
 
@@ -15,3 +18,4 @@ No terminal, digite:
 Em seguida, teste se funcionou usando:
 
 - echo \$SHELL
+
